@@ -60,3 +60,6 @@
 .siteFooter>a:last-of-type{font-size:11px}
 @media (max-width:700px){.navcta{font-size:10px}}
 @media (max-width:390px){.navcta{font-size:10px}}
+
+/* Customer reviews */
+.reviewEntry{max-width:680px;margin:32px auto 0;border:1px solid #c9c5bb;padding:24px}.reviewEntry summary{cursor:pointer;font-weight:600}.reviewEntry form{display:grid;gap:16px;margin-top:24px}.reviewEntry label{display:grid;gap:8px}.reviewEntry input:not([type=checkbox]),.reviewEntry select,.reviewEntry textarea{width:100%;box-sizing:border-box;padding:12px;border:1px solid #c9c5bb;background:#fff;color:#20251e;font:inherit}.reviewEntry textarea{min-height:120px}.reviewEntry .reviewConsent{display:flex;align-items:flex-start;font-size:14px}.reviewConsent input{width:auto}.reviewEntry .btn:disabled{opacity:.55;cursor:not-allowed}.reviewStars{color:#8b6817;font-size:22px;letter-spacing:3px}.reviewCard blockquote{overflow-wrap:anywhere;white-space:pre-wrap}.reviewGrid:empty{display:none}.reviewEntry summary:focus-visible{outline:2px solid #55584f}
