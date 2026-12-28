@@ -28,7 +28,8 @@ script.onerror=()=>{result.textContent="Не удалось загрузить �
 form.addEventListener("submit",async e=>{
 e.preventDefault();if(button.disabled||busy)return;busy=true;button.disabled=true;
 const data=Object.fromEntries(new FormData(form));
-try{const r=await fetch(api,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});if(!r.ok)throw Error();form.reset();result.textContent="Спасибо! Ваш отзыв отправлен на модерацию.";}
+try{const r=await fetch(api,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});if(!r.ok)throw Error();try{if(typeof window.ym==="function")window.ym(112213235,"reachGoal","review_submitted");}catch{}
+form.reset();result.textContent="Спасибо! Ваш отзыв отправлен на модерацию.";}
 catch{result.textContent="Не удалось отправить отзыв. Попробуйте ещё раз.";}
 finally{busy=false;if(widget!==undefined)turnstile.reset(widget);}
 });load();
